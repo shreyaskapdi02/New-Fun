@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>15 Questions Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="quiz-container" id="quiz-box">
+    <div class="controls" style="margin-bottom: 15px;">
+        <span id="progress">Question 1 / 15</span>
+    </div>
+    <h2 id="question-text">Question will appear here</h2>
+    <div class="options" id="options-container">
+        </div>
+    <div class="controls">
+        <div></div>
+        <button class="next-btn" id="next-btn" disabled>Next</button>
+    </div>
+</div>
+
+<div class="quiz-container result-container" id="result-box">
+    <h2>Quiz Completed! 🎉</h2>
+    <h3 id="score-text">Your Score: </h3>
+    <hr>
+    <div id="review-container">
+        </div>
+    <button class="next-btn" id="restart-btn" style="margin-top: 20px; width: 100%;">Restart Quiz</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
